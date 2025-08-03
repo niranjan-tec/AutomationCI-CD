@@ -1,0 +1,7 @@
+VermaTech\PageObject\CheckOutPage.class
+VermaTech\PageObject\ConfirmationPage.class
+VermaTech\PageObject\OrderPage.class
+VermaTech\AbstractComponent\AbstractComponent.class
+VermaTech\PageObject\CartPage.class
+VermaTech\PageObject\LandingPage.class
+VermaTech\PageObject\ProductCatalogue.class
